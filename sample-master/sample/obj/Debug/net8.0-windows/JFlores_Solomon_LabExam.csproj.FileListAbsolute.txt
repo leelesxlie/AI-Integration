@@ -1,0 +1,8 @@
+C:\Users\solom\source\repos\sample-master\sample\obj\Debug\net8.0-windows\JFlores_Solomon_LabExam.csproj.AssemblyReference.cache
+C:\Users\solom\source\repos\sample-master\sample\obj\Debug\net8.0-windows\sample.Form1.resources
+C:\Users\solom\source\repos\sample-master\sample\obj\Debug\net8.0-windows\JFlores_Solomon_LabExam.Properties.Resources.resources
+C:\Users\solom\source\repos\sample-master\sample\obj\Debug\net8.0-windows\JFlores_Solomon_LabExam.csproj.GenerateResource.cache
+C:\Users\solom\source\repos\sample-master\sample\obj\Debug\net8.0-windows\JFlores_Solomon_LabExam.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\solom\source\repos\sample-master\sample\obj\Debug\net8.0-windows\JFlores_Solomon_LabExam.AssemblyInfoInputs.cache
+C:\Users\solom\source\repos\sample-master\sample\obj\Debug\net8.0-windows\JFlores_Solomon_LabExam.AssemblyInfo.cs
+C:\Users\solom\source\repos\sample-master\sample\obj\Debug\net8.0-windows\JFlores_Solomon_LabExam.csproj.CoreCompileInputs.cache
